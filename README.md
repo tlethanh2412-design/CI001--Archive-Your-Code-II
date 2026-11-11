@@ -10,13 +10,14 @@ This repository archives my CI001 programming work for Assignment II.
 
 ## Important note about reconstructed source files
 
-Some original submissions were written on university lab computers and were not retained. For those problems, `src/main.cpp` is a reconstructed implementation based on the problem requirements and my learning notes, not a recovered copy of the original submission. The historical AC results in the reports are based on my own course record. A reconstructed version is not marked as independently verified until I compile and resubmit it.
+Some original submissions were written on university lab computers and were not retained. For those problems, `src/main.cpp` is a reconstructed implementation based on the problem requirements and learning notes, not a recovered copy of the original submission. The student has compiled/submitted the archived reconstructed versions and reported AC for all 14 archived occurrences, including bonus UVa 11417. This is a student-reported OJ result; it does not mean the original source files were recovered.
 
-Each problem report follows the official Assignment II README template as closely as possible. Missing historical failed code and test execution evidence are identified honestly rather than invented.
+Each problem report follows the official Assignment II README template as closely as possible. Missing historical failed code and local test execution evidence are identified honestly rather than invented.
 
 ## Current archive progress
 
-- 13 unique UVa problem IDs have report and source folders.
-- 14 historical AC occurrences were reported; UVa 11461 appears in both Week 5 and Week 8.
-- UVa 11417 was recorded as a bonus problem.
-- Current reconstructed code still needs independent compile/test/submission evidence.
+- 14 problem folders contain a report and `src/main.cpp`.
+- 13 unique UVa problem IDs are represented; UVa 11461 appears in both Week 5 and Week 8.
+- 14 archived occurrences are reported AC, including bonus UVa 11417.
+- The original lab-computer submissions were not retained; all archived source files are reconstructions.
+- Local normal/boundary/edge test logs or screenshots have not yet been added where the report says they are unavailable.
