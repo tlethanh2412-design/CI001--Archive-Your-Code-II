@@ -115,7 +115,7 @@ AI assistance was used to reconstruct and review this archive version, explain t
 
 | Problem ID / Title | AI Tool Used | How It Was Used | Verification Performed Independently |
 |---|---|---|---|
-| UVa 11417 - GCD Sum | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student submitted the code and reported Wrong Answer. The output format was corrected; resubmission is pending. |
+| UVa 11417 - GCD Sum | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student resubmitted the corrected output format and reported AC. The earlier Wrong Answer was caused by the extra `G(n) = ` text. |
 
 ## 9. Final Re-review Checklist
 
@@ -124,5 +124,5 @@ AI assistance was used to reconstruct and review this archive version, explain t
 - [x] Strategy, pseudocode, and complexity analysis describe the reconstructed source.
 - [ ] Original fail code is attached, or the unavailable-original-source limitation is accepted by the instructor.
 - [ ] The test table is updated with actual executed results for normal, boundary, and edge cases.
-- [ ] Resubmit the corrected source and record the actual UVa verdict.
+- [x] Corrected source resubmitted; student reported AC.
 - [x] AI usage is disclosed accurately.
