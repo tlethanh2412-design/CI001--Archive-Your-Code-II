@@ -1,6 +1,6 @@
 # Code Review Report: UVa 11417 - GCD Sum
 
-> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student reported a historical Accepted result. The archived reconstruction has not yet been independently resubmitted, so no new AC claim is made.
+> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The latest submission of this reconstructed version received Wrong Answer. The output format was corrected afterward; the corrected version is awaiting resubmission.
 
 ## 1. Problem Information
 
@@ -9,16 +9,16 @@
 - **Problem Title:** GCD Sum
 - **Problem Link:** [UVa Online Judge problem archive](https://onlinejudge.org/) (search by problem ID 11417)
 - **Language / Version:** C++ (exact compiler/version used in the original lab is not recorded)
-- **Submission Result:** Accepted (historical result reported by student); reconstructed source pending independent resubmission
+- **Latest Submission Result:** Wrong Answer before the output-format correction; corrected source is awaiting resubmission
 - **Source Code (Initial/Fail):** Not available. Original lab-computer source was not retained.
-- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed version; not yet independently verified as AC)
+- **Source Code (Corrected):** [src/main.cpp](./src/main.cpp) (output format corrected; awaiting UVa resubmission)
 - **Review Date:** 2026-11-11
 - **Course Record:** Week 5; Bonus
 
 ## 2. Problem Statement in My Own Words
 
 - **Input:** An integer n per case; stop when n is zero.
-- **Expected output:** Print the sum of gcd(i,j) for all pairs 1 <= i < j <= n, using the required format G(n) = sum.
+- **Expected output:** Print only the sum of gcd(i,j) for all pairs 1 <= i < j <= n, as one integer per input n.
 - **Main rules / constraints:** Each unordered pair is included exactly once; i must be strictly smaller than j.
 - **Core task:** Use two nested loops to enumerate every pair and add its GCD, found by the Euclidean algorithm.
 
@@ -51,7 +51,7 @@ READ n until n == 0
   FOR i = 1 TO n-1
     FOR j = i+1 TO n
       sum = sum + gcd(i,j)
-  PRINT "G(" + n + ") = " + sum
+  PRINT sum
 END
 ```
 
@@ -78,16 +78,16 @@ The code uses basic C++ constructs that match the current course level: variable
 
 ## 6. Test Evidence
 
-The expected behaviors below are review test cases, not claimed execution logs. The reconstructed source still needs to be run or submitted to record actual results.
+The expected behaviors below are review test cases. The corrected source has not yet been resubmitted; update the actual-result column after checking it on UVa.
 
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
-| Normal | n=2 | G(2) = 1 | Not re-run | Only pair is (1,2) |
-| Boundary | n=1 | G(1) = 0 | Not re-run | No valid pair |
-| Edge | n=0 | No output; stop | Not re-run | Sentinel |
+| Normal | n=2 | 1 | Pending resubmission | Only pair is (1,2) |
+| Boundary | n=1 | 0 | Pending resubmission | No valid pair |
+| Edge | n=0 | No output; stop | Pending resubmission | Sentinel |
 
-- **Historical evidence:** Student reports that this problem received AC during the semester.
-- **Current reconstruction evidence:** Not yet run/submitted independently. Add actual output or an OJ screenshot after verification.
+- **Latest submission evidence:** The submitted version received Wrong Answer. Review identified an output-format mismatch: it printed `G(n) = sum`, but UVa expects only the numeric sum.
+- **Correction made:** The source now prints only `sum`. Resubmit this corrected version and record the resulting verdict.
 
 ## 7. Difference and Reflection
 
@@ -103,19 +103,19 @@ The expected behaviors below are review test cases, not claimed execution logs. 
 
 ### Reflection
 
-- **Root cause:** The exact original mistake cannot be established because the first source was not preserved. The original code history was not retained; the archived version uses a basic Euclidean GCD function.
-- **Lesson learned:** The condition j=i+1 ensures i<j and avoids counting a pair twice or pairing a number with itself.
+- **Root cause of the latest Wrong Answer:** The code printed the label `G(n) = ` before the answer. UVa 11417 expects only the sum, without any label. The output statement has now been corrected.
+- **Lesson learned:** Even when the GCD calculation is correct, extra text in the output can cause Wrong Answer. Match the judge's output format exactly. The condition `j = i + 1` ensures each pair is counted once.
 - **Next action:** Before submitting a similar problem, check the input termination condition, the smallest and boundary cases, and the exact output format. Then compile and test the code before submitting.
 
 ## 8. AI Usage Disclaimer
 
-AI assistance was used to reconstruct and review this archive version, explain the algorithm, check edge cases, and improve the report structure. The original source and original debugging history were not available to the AI. The student reviewed the reconstructed code, but must independently run or resubmit it and confirm the final result before marking this reconstruction as verified.
+AI assistance was used to reconstruct and review this archive version, explain the algorithm, check edge cases, and improve the report structure. The original source and original debugging history were not available to the AI. The student submitted the reconstructed code and reported Wrong Answer. AI identified and corrected the extra output label. The corrected version still needs the student's resubmission to confirm Accepted.
 
 ### AI Usage Record
 
 | Problem ID / Title | AI Tool Used | How It Was Used | Verification Performed Independently |
 |---|---|---|---|
-| UVa 11417 - GCD Sum | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student visually reviewed the code. New compile/OJ verification is still pending. |
+| UVa 11417 - GCD Sum | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student submitted the code and reported Wrong Answer. The output format was corrected; resubmission is pending. |
 
 ## 9. Final Re-review Checklist
 
@@ -124,5 +124,5 @@ AI assistance was used to reconstruct and review this archive version, explain t
 - [x] Strategy, pseudocode, and complexity analysis describe the reconstructed source.
 - [ ] Original fail code is attached, or the unavailable-original-source limitation is accepted by the instructor.
 - [ ] The test table is updated with actual executed results for normal, boundary, and edge cases.
-- [ ] The reconstructed source is compiled and independently resubmitted; result is recorded accurately.
+- [ ] Resubmit the corrected source and record the actual UVa verdict.
 - [x] AI usage is disclosed accurately.
