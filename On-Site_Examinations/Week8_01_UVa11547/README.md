@@ -1,6 +1,6 @@
 # Code Review Report: UVa 11547 - Automatic Answer
 
-> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student reported a historical Accepted result. The archived reconstruction has not yet been independently resubmitted, so no new AC claim is made.
+> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student has compiled/submitted the archived reconstructed source and reported Accepted (AC). The original lab-computer source was not retained; this file is a reconstruction.
 
 ## 1. Problem Information
 
@@ -9,9 +9,9 @@
 - **Problem Title:** Automatic Answer
 - **Problem Link:** [UVa Online Judge problem archive](https://onlinejudge.org/) (search by problem ID 11547)
 - **Language / Version:** C++ (exact compiler/version used in the original lab is not recorded)
-- **Submission Result:** Accepted (historical result reported by student); reconstructed source pending independent resubmission
+- **Submission Result:** Accepted (AC; reconstructed source submitted and result reported by student)
 - **Source Code (Initial/Fail):** Not available. Original lab-computer source was not retained.
-- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed version; not yet independently verified as AC)
+- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed version; AC reported by student)
 - **Review Date:** 2026-11-11
 - **Course Record:** Week 8; Regular
 
@@ -86,7 +86,7 @@ The expected behaviors below are review test cases, not claimed execution logs. 
 | Edge | Negative intermediate result, result ending in zero, and ordinary positive input. | See expected behavior above | Not re-run | Termination or special case |
 
 - **Historical evidence:** Student reports that this problem received AC during the semester.
-- **Current reconstruction evidence:** Not yet run/submitted independently. Add actual output or an OJ screenshot after verification.
+- **Current reconstruction evidence:** The student reports that the reconstructed source was submitted and received AC. Separate local test execution logs/screenshots have not been added.
 
 ## 7. Difference and Reflection
 
@@ -114,7 +114,7 @@ AI assistance was used to reconstruct and review this archive version, explain t
 
 | Problem ID / Title | AI Tool Used | How It Was Used | Verification Performed Independently |
 |---|---|---|---|
-| UVa 11547 - Automatic Answer | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student visually reviewed the code. New compile/OJ verification is still pending. |
+| UVa 11547 - Automatic Answer | ChatGPT | Reconstructed draft from problem requirements and student-provided learning context; reviewed logic, code readability, and report | Student submitted the reconstructed source and reported AC. Original source remains unavailable. |
 
 ## 9. Final Re-review Checklist
 
@@ -123,5 +123,5 @@ AI assistance was used to reconstruct and review this archive version, explain t
 - [x] Strategy, pseudocode, and complexity analysis describe the reconstructed source.
 - [ ] Original fail code is attached, or the unavailable-original-source limitation is accepted by the instructor.
 - [ ] The test table is updated with actual executed results for normal, boundary, and edge cases.
-- [ ] The reconstructed source is compiled and independently resubmitted; result is recorded accurately.
+- [x] The reconstructed source was submitted; the student reported AC.
 - [x] AI usage is disclosed accurately.
