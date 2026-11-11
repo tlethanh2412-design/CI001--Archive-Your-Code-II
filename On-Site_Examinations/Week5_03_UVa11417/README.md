@@ -1,6 +1,6 @@
 # Code Review Report: UVa 11417 - GCD Sum
 
-> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The latest submission of this reconstructed version received Wrong Answer. The output format was corrected afterward; the corrected version is awaiting resubmission.
+> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student resubmitted the corrected reconstructed version and reported Accepted (AC). The original lab-computer source was not retained.
 
 ## 1. Problem Information
 
@@ -9,9 +9,9 @@
 - **Problem Title:** GCD Sum
 - **Problem Link:** [UVa Online Judge problem archive](https://onlinejudge.org/) (search by problem ID 11417)
 - **Language / Version:** C++ (exact compiler/version used in the original lab is not recorded)
-- **Latest Submission Result:** Wrong Answer before the output-format correction; corrected source is awaiting resubmission
+- **Latest Submission Result:** Accepted (AC; corrected source resubmitted and result reported by student)
 - **Source Code (Initial/Fail):** Not available. Original lab-computer source was not retained.
-- **Source Code (Corrected):** [src/main.cpp](./src/main.cpp) (output format corrected; awaiting UVa resubmission)
+- **Source Code (Corrected):** [src/main.cpp](./src/main.cpp) (corrected reconstructed source; AC reported by student)
 - **Review Date:** 2026-11-11
 - **Course Record:** Week 5; Bonus
 
@@ -78,15 +78,15 @@ The code uses basic C++ constructs that match the current course level: variable
 
 ## 6. Test Evidence
 
-The expected behaviors below are review test cases. The corrected source has not yet been resubmitted; update the actual-result column after checking it on UVa.
+The expected behaviors below are review test cases. The student reports that the corrected source was resubmitted and received AC. Local execution logs/screenshots are not included.
 
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
-| Normal | n=2 | 1 | Pending resubmission | Only pair is (1,2) |
+| Normal | n=2 | 1 | AC reported by student | Only pair is (1,2) |
 | Boundary | n=1 | 0 | Pending resubmission | No valid pair |
 | Edge | n=0 | No output; stop | Pending resubmission | Sentinel |
 
-- **Latest submission evidence:** The submitted version received Wrong Answer. Review identified an output-format mismatch: it printed `G(n) = sum`, but UVa expects only the numeric sum.
+- **Latest submission evidence:** The earlier submitted version received Wrong Answer due to an output-format mismatch. After removing `G(n) = ` and resubmitting, the student reported AC.
 - **Correction made:** The source now prints only `sum`. Resubmit this corrected version and record the resulting verdict.
 
 ## 7. Difference and Reflection
@@ -109,7 +109,7 @@ The expected behaviors below are review test cases. The corrected source has not
 
 ## 8. AI Usage Disclaimer
 
-AI assistance was used to reconstruct and review this archive version, explain the algorithm, check edge cases, and improve the report structure. The original source and original debugging history were not available to the AI. The student submitted the reconstructed code and reported Wrong Answer. AI identified and corrected the extra output label. The corrected version still needs the student's resubmission to confirm Accepted.
+AI assistance was used to reconstruct and review this archive version, explain the algorithm, check edge cases, and improve the report structure. The original source and original debugging history were not available to the AI. The student submitted the reconstructed code, reported the initial Wrong Answer, and later confirmed AC after resubmitting the corrected output format. AI helped identify the extra output label.
 
 ### AI Usage Record
 
