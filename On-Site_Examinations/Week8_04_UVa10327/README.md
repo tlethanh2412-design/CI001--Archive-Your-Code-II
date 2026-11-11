@@ -1,6 +1,6 @@
 # Code Review Report: UVa 10327 - Flip Sort
 
-> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student reported a historical Accepted result. The archived reconstruction has not yet been independently resubmitted, so no new AC claim is made.
+> **Archive note:** This is a reconstructed report and source, not a recovered copy of the original lab-computer submission. The student has compiled/submitted the archived reconstructed source and reported Accepted (AC). The original lab-computer source was not retained; this file is a reconstruction.
 
 ## 1. Problem Information
 
