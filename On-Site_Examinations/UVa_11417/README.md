@@ -18,7 +18,7 @@
 ## 2. Problem Statement in My Own Words
 
 - **Input:** An integer n per case; stop when n is zero.
-- **Expected output:** Sum gcd(i,j) for all pairs 1 <= i < j <= n.
+- **Expected output:** Print the sum of gcd(i,j) for all pairs 1 <= i < j <= n, using the required format G(n) = sum.
 - **Main rules / constraints:** Each unordered pair is included exactly once; i must be strictly smaller than j.
 - **Core task:** Use two nested loops to enumerate every pair and add its GCD, found by the Euclidean algorithm.
 
@@ -82,8 +82,8 @@ The expected behaviors below are review test cases, not claimed execution logs. 
 
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
-| Normal | n=2 | 1 | Not re-run | Only pair is (1,2) |
-| Boundary | n=1 | 0 | Not re-run | No valid pair |
+| Normal | n=2 | G(2) = 1 | Not re-run | Only pair is (1,2) |
+| Boundary | n=1 | G(1) = 0 | Not re-run | No valid pair |
 | Edge | n=0 | No output; stop | Not re-run | Sentinel |
 
 - **Historical evidence:** Student reports that this problem received AC during the semester.
