@@ -10,7 +10,7 @@ int main() {
         }
 
         int count = 0;
-        for (int i = 1; i * i <= b; i++) {
+        for (long long i = 1; i * i <= b; i++) {
             if (i * i >= a) {
                 count++;
             }
