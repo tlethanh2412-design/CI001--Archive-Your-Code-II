@@ -22,7 +22,7 @@ int main() {
             }
         }
 
-        cout << "G(" << n << ") = " << sum << '\n';
+        cout << sum << '\n';
     }
 
     return 0;
