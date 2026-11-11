@@ -1,6 +1,6 @@
 # Code Review Report: UVa 494 - Kindergarten Counting Game
 
-> **Archive note:** Reconstructed report and source, not recovered original lab-computer submission. The student reported historical AC. This reconstruction has not yet been independently resubmitted.
+> **Archive note:** Reconstructed report and source, not recovered original lab-computer submission. The student has submitted this reconstructed version and reported AC.
 
 ## 1. Problem Information
 - **Platform:** UVa Online Judge
@@ -8,9 +8,9 @@
 - **Problem Title:** Kindergarten Counting Game
 - **Problem Link:** [UVa Online Judge archive](https://onlinejudge.org/) (search problem ID 494)
 - **Language / Version:** C++ (original compiler version not recorded)
-- **Submission Result:** Accepted (historical result reported by student); reconstructed source pending independent verification
+- **Submission Result:** Accepted (AC; reconstructed source submitted and result reported by student)
 - **Source Code (Initial/Fail):** Unavailable; original lab-computer source was not retained.
-- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed; not yet independently verified)
+- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed; AC reported by student)
 - **Review Date:** 2026-11-11
 - **Course Record:** Week 9; regular on-site examination
 
@@ -74,7 +74,7 @@ The following are review test cases and expected behavior, not claimed execution
 | Edge | abc123def | 2 | Not run | Review case |
 
 - **Historical evidence:** Student reports a historical AC.
-- **Current reconstruction evidence:** Not yet independently compiled/submitted. Add actual output or an OJ screenshot after verification.
+- **Current reconstruction evidence:** The student reports AC for the reconstructed submission. Separate local test execution logs/screenshots have not been added.
 
 ## 7. Difference and Reflection
 
@@ -98,7 +98,7 @@ AI assistance was used to reconstruct and review this archive version, explain t
 ### AI Usage Record
 | Problem ID / Title | AI Tool Used | How It Was Used | Verification Performed Independently |
 |---|---|---|---|
-| UVa 494 - Kindergarten Counting Game | ChatGPT | Reconstructed draft and reviewed logic, readability, and report | Student visually reviewed the code; compile/OJ verification pending |
+| UVa 494 - Kindergarten Counting Game | ChatGPT | Reconstructed draft and reviewed logic, readability, and report | Student submitted the reconstructed source and reported AC. Original source remains unavailable. |
 
 ## 9. Final Re-review Checklist
 - [x] Problem ID, title, historical result, and source link are recorded; compiler version is marked unknown.
@@ -106,5 +106,5 @@ AI assistance was used to reconstruct and review this archive version, explain t
 - [x] Strategy, pseudocode, and complexity analysis match reconstructed source.
 - [ ] Original fail code attached, or instructor accepts the documented unavailable-source limitation.
 - [ ] Actual executed results added for normal, boundary, and edge tests.
-- [ ] Reconstructed source compiled and independently resubmitted; result recorded accurately.
+- [x] Reconstructed source submitted; student reported AC.
 - [x] AI usage disclosed accurately.
