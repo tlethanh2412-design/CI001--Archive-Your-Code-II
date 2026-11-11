@@ -83,8 +83,8 @@ The expected behaviors below are review test cases. The student reports that the
 | Test Category | Input Summary | Expected Result | Actual Result | Purpose |
 |---|---|---|---|---|
 | Normal | n=2 | 1 | AC reported by student | Only pair is (1,2) |
-| Boundary | n=1 | 0 | Pending resubmission | No valid pair |
-| Edge | n=0 | No output; stop | Pending resubmission | Sentinel |
+| Boundary | n=1 | 0 | Not separately run as an individual local test | No valid pair |
+| Edge | n=0 | No output; stop | Not separately run as an individual local test | Sentinel |
 
 - **Latest submission evidence:** The earlier submitted version received Wrong Answer due to an output-format mismatch. After removing `G(n) = ` and resubmitting, the student reported AC.
 - **Correction made:** The source now prints only `sum`. Resubmit this corrected version and record the resulting verdict.
