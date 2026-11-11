@@ -51,7 +51,7 @@ READ n until n == 0
   FOR i = 1 TO n-1
     FOR j = i+1 TO n
       sum = sum + gcd(i,j)
-  PRINT sum
+  PRINT "G(" + n + ") = " + sum
 END
 ```
 
