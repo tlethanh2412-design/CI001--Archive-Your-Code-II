@@ -22,8 +22,8 @@ Each problem report follows the official Assignment II README template as closel
 - Original lab-computer submissions were not retained; archived sources are reconstructions.
 
 ### Before-Class Exercises
-- 7 of 32 listed LeetCode exercises archived so far (Weeks 1–4).
-- All 7 are reported AC by the student.
+- 8 of 32 listed LeetCode exercises archived so far (Weeks 1–4).
+- All 8 are reported AC by the student.
 - Each archived problem folder contains a report and `src/main.cpp`.
 - Historical rejected code and local test logs were not retained where unavailable.
 
