@@ -11,8 +11,8 @@ LeetCode problems assigned before class, organized by week and problem.
 | 2 | [1523](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Count Odd Numbers in an Interval Range | AC (student-reported) |
 | 2 | [412](https://leetcode.com/problems/fizz-buzz/) | Fizz Buzz | AC (student-reported) |
 | 3 | [1342](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Number of Steps to Reduce a Number to Zero | AC (student-reported) |
-| 3 | [258](https://leetcode.com/problems/add-digits/) | Add Digits | AC (student-reported) |\n| 4 | [1154](https://leetcode.com/problems/day-of-the-year/) | Day of the Year | AC (student-reported) |
+| 3 | [258](https://leetcode.com/problems/add-digits/) | Add Digits | AC (student-reported) |\n| 4 | [1154](https://leetcode.com/problems/day-of-the-year/) | Day of the Year | AC (student-reported) |\n| 4 | [1185](https://leetcode.com/problems/day-of-the-week/) | Day of the Week | AC (student-reported) |
 
-**Progress:** 7 of 32 listed Before-Class exercises archived as AC (Weeks 1–4). Remaining assigned problems are not yet archived.
+**Progress:** 8 of 32 listed Before-Class exercises archived as AC (Weeks 1–4). Remaining assigned problems are not yet archived.
 
 Each problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. The code is based on the student's code shared during practice, with documented corrections only. Historical rejected code and local test logs were not retained and are not fabricated.
