@@ -1,30 +1,38 @@
-#include <iostream>
-#include <string>
-#include <cctype>
+#include <bits/stdc++.h>
+
 using namespace std;
-int main() {
-    int n;
-    cin >> n;
+
+int main()
+{
+    int cnt[26] = {0};
+    long long n;
+    cin >>n;
     cin.ignore();
-    int count[26] = {0};
-    while (n--) {
+    while(n--){
         string s;
-        getline(cin, s);
-        for (char ch : s) {
-            char c = (char)toupper((unsigned char)ch);
-            if (c >= 'A' && c <= 'Z') count[c - 'A']++;
+        getline(cin,s);
+        for(int i= 0;i<s.size();i++){
+            char c = toupper(s[i]);
+            if(c>='A'&&c<='Z'){
+                cnt[c-'A']++;
+            }
         }
     }
     bool used[26] = {false};
-    for (int k = 0; k < 26; k++) {
+    for(int k = 0;k<26;k++){
         int best = -1;
-        for (int i = 0; i < 26; i++) {
-            if (count[i] == 0 || used[i]) continue;
-            if (best == -1 || count[i] > count[best]) best = i;
+        for(int i = 0;i<26;i++){
+            if(cnt[i]==0||used[i]==true){
+                continue;
+            }
+            if(best == -1||cnt[i]>cnt[best]){
+                best = i;
+            }
         }
-        if (best == -1) break;
-        cout << char('A' + best) << ' ' << count[best] << '\n';
-        used[best] = true;
+        if(best == -1){
+            break;
+        }
+        cout << char('A'+best) << " " << cnt[best] << endl;
+        used[best]=true;
     }
-    return 0;
 }
