@@ -27,6 +27,6 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 - There are 13 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
 - Ten occurrences in Weeks 4, 5, 6, and 9 now use source recovered and supplied by the student.
 - Four Week 8 occurrences remain reconstructed because the original code was unavailable, as requested.
-- The recovered UVa 12468 source has a branch worth confirming: when b<a, b-a is negative and still satisfies b-a<50. The source was not changed; this note flags a possible paste mix-up.
+- UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the corrected version has not yet been reported as newly submitted.
 - No historical rejected source code or local execution logs/screenshots were supplied for the recovered files. AC is student-reported and kept separate from local test evidence.
 - Each updated README describes the source stored beside it.
