@@ -1,19 +1,19 @@
-#include <iostream>
-#include <algorithm>
-#include <cstdlib>
+#include <bits/stdc++.h>
+
 using namespace std;
 
-int main() {
-    int a, b;
-
-    while (cin >> a >> b) {
-        if (a == -1 && b == -1) {
+int main()
+{
+    int a,b;
+    while(cin >> a >>b){
+        if(a==-1&&b==-1){
             break;
         }
-
-        int diff = abs(a - b);
-        cout << min(diff, 100 - diff) << '\n';
+        if(b-a<50){
+            cout << b-a << endl;
+        }
+        else{
+            cout << (a-0)+1 << endl;
+        }
     }
-
-    return 0;
 }
