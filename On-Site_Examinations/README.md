@@ -21,12 +21,14 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 | 9 | [10008](./Week9_02_UVa10008/README.md) | What's Cryptanalysis? | Regular — AC reported | Recovered source |
 | 9 | [10252](./Week9_03_UVa10252/README.md) | Common Permutation | Regular — AC reported | Recovered source |
 | 10 | [401](./Week10_01_UVa401/README.md) | Palindromes | Regular — AC reported | Source supplied by student |
+| 10 | [455](./Week10_02_UVa455/README.md) | Periodic Strings | Regular — AC reported | Source supplied by student |
 
 ## Verification and archive notes
 
-- The student reports AC for all 15 archived problem occurrences, including bonus UVa 11417.
-- There are 14 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
+- The student reports AC for all 16 archived problem occurrences, including bonus UVa 11417.
+- There are 15 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
 - Ten occurrences in Weeks 4, 5, 6, and 9 use source recovered and supplied by the student; UVa 12468 was corrected after identifying a wrong pasted file, and the student now reports AC for that corrected source.
+- Two Week 10 occurrences use source supplied by the student.
 - Four Week 8 occurrences remain reconstructed because the original code was unavailable, as requested.
 - UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the student reports AC for this corrected source.
 - No historical rejected source code or local execution logs/screenshots were supplied for the recovered files. AC is student-reported and kept separate from local test evidence.
