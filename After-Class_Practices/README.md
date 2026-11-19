@@ -19,7 +19,8 @@ LeetCode exercises assigned after class, organized by week and problem.
 | 6 | [405](https://leetcode.com/problems/convert-a-number-to-hexadecimal/) | Convert a Number to Hexadecimal | AC (student-reported) |
 | 6 | [168](https://leetcode.com/problems/excel-sheet-column-title/) | Excel Sheet Column Title | AC (student-reported) |
 | 7 | [704](https://leetcode.com/problems/binary-search/) | Binary Search | AC (student-reported) |
+| 7 | [35](https://leetcode.com/problems/search-insert-position/) | Search Insert Position | AC (student-reported) |
 
-**Progress:** 13 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
+**Progress:** 14 of 32 listed After-Class exercises archived as AC. Weeks 1–7 are now complete.
 
 Each archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
