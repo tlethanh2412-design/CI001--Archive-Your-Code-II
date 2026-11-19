@@ -23,8 +23,8 @@ Each problem report follows the nine-section Assignment II README structure.
 - 4 Week 8 occurrences remain reconstructed because the original code was unavailable.
 
 ### Before-Class Exercises
-- 8 of 32 listed LeetCode exercises archived so far (Weeks 1–4).
-- All 8 are reported AC by the student.
+- 9 of 32 listed LeetCode exercises archived so far (Weeks 1–5).
+- All 9 are reported AC by the student.
 - Each archived problem folder contains a report and src/main.cpp.
 - Historical rejected code and local test logs are not fabricated where unavailable.
 
