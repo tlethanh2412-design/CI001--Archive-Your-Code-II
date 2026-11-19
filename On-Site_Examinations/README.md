@@ -7,7 +7,7 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 | Week | UVa ID | Problem | Course status | Source status |
 |---|---:|---|---|---|
 | 4 | [11677](./Week4_01_UVa11677/README.md) | Alarm Clock | Regular — AC reported | Recovered source |
-| 4 | [12468](./Week4_02_UVa12468/README.md) | Zapping | Regular — AC reported | Recovered source; review note |
+| 4 | [12468](./Week4_02_UVa12468/README.md) | Zapping | Regular — corrected source AC reported | Recovered and corrected source |
 | 5 | [11461](./Week5_01_UVa11461/README.md) | Square Numbers | Regular — AC reported | Recovered source |
 | 5 | [11388](./Week5_02_UVa11388/README.md) | GCD LCM | Regular — AC reported | Recovered source |
 | 5 | [11417](./Week5_03_UVa11417/README.md) | GCD Sum | Bonus — AC reported | Recovered source |
@@ -25,8 +25,8 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 
 - The student reports AC for all 14 archived problem occurrences, including bonus UVa 11417.
 - There are 13 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
-- Ten occurrences in Weeks 4, 5, 6, and 9 now use source recovered and supplied by the student.
+- Ten occurrences in Weeks 4, 5, 6, and 9 use source recovered and supplied by the student; UVa 12468 was corrected after identifying a wrong pasted file, and the student now reports AC for that corrected source.
 - Four Week 8 occurrences remain reconstructed because the original code was unavailable, as requested.
-- UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the corrected version has not yet been reported as newly submitted.
+- UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the student reports AC for this corrected source.
 - No historical rejected source code or local execution logs/screenshots were supplied for the recovered files. AC is student-reported and kept separate from local test evidence.
 - Each updated README describes the source stored beside it.
