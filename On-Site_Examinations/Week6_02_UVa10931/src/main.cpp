@@ -1,26 +1,28 @@
-#include <iostream>
-#include <string>
-#include <algorithm>
+#include <bits/stdc++.h>
+
 using namespace std;
 
-int main() {
-    int n;
-
-    while (cin >> n && n != 0) {
-        int value = n;
-        int ones = 0;
-        string binary;
-
-        while (value > 0) {
-            int bit = value % 2;
-            binary += char('0' + bit);
-            ones += bit;
-            value /= 2;
+int main()
+{
+    long long n;
+    while(cin >>n&&n!=0){
+       string s = "";
+       long long x = n;
+       int c = 0;
+       if(n==0){
+        s = "0";
+       }
+       cout << "The parity of ";
+       while(n>0){
+        x = n %2;
+        s += char(x+'0');
+        n = n/2;
+        if(x==1){
+            c++;
         }
+       }
+       reverse(s.begin(),s.end());
+       cout <<s << " is " << c << " (mod 2)." << endl;
 
-        reverse(binary.begin(), binary.end());
-        cout << "The parity of " << binary << " is " << ones << " (mod 2).\n";
-    }
-
-    return 0;
+}
 }
