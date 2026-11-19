@@ -15,7 +15,8 @@ LeetCode exercises assigned after class, organized by week and problem.
 | 4 | [1360](https://leetcode.com/problems/number-of-days-between-two-dates/) | Number of Days Between Two Dates | AC (student-reported) |
 | 4 | [1344](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | Angle Between Hands of a Clock | AC (student-reported) |
 | 5 | [507](https://leetcode.com/problems/perfect-number/) | Perfect Number | AC (student-reported) |
+| 5 | [204](https://leetcode.com/problems/count-primes/) | Count Primes | AC (student-reported) |
 
-**Progress:** 9 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
+**Progress:** 10 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
 
 Each archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
