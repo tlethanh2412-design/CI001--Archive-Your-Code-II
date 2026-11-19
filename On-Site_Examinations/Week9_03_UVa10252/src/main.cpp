@@ -1,18 +1,27 @@
-#include <iostream>
-#include <string>
-#include <algorithm>
+#include <bits/stdc++.h>
+
 using namespace std;
-int main() {
-    string a, b;
-    while (getline(cin, a) && getline(cin, b)) {
-        int countA[26] = {0}, countB[26] = {0};
-        for (char c : a) if (c >= 'a' && c <= 'z') countA[c - 'a']++;
-        for (char c : b) if (c >= 'a' && c <= 'z') countB[c - 'a']++;
-        for (int i = 0; i < 26; i++) {
-            int times = min(countA[i], countB[i]);
-            for (int j = 0; j < times; j++) cout << char('a' + i);
+
+int main()
+{
+    string s1,s2;
+    while(getline(cin,s1)&&getline(cin,s2)){
+        int cnt1[26] = {0};
+        int cnt2[26] ={0};
+        for(int i = 0;i<s1.size();i++){
+            cnt1[s1[i]-'a']++;
         }
-        cout << '\n';
+        for(int i = 0;i<s2.size();i++){
+            cnt2[s2[i]-'a']++;
+        }
+        for(int i = 0;i<26;i++){
+            int t = min(cnt1[i],cnt2[i]);
+            for(int k = 0;k<t; k++){
+                cout << char('a'+i);
+            }
+        }
+        cout << "\n";
     }
-    return 0;
+
+
 }
