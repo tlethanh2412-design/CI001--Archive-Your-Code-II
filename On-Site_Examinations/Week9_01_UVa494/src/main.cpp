@@ -1,20 +1,24 @@
-#include <iostream>
-#include <string>
-#include <cctype>
+#include <bits/stdc++.h>
+
 using namespace std;
-int main() {
+
+int main()
+{
     string s;
-    while (getline(cin, s)) {
-        int count = 0;
-        bool inWord = false;
-        for (int i = 0; i < (int)s.size(); i++) {
-            if (isalpha((unsigned char)s[i])) {
-                if (!inWord) { count++; inWord = true; }
-            } else {
-                inWord = false;
+    while(getline(cin,s)){
+            int cnt = 0;
+            bool words = false;
+        for(int i = 0;i<s.size();i++){
+            if(isalpha(s[i])){
+                if(words == false){
+                    cnt++;
+                    words = true;
+                }
+            }
+            else{
+                words = false;
             }
         }
-        cout << count << '\n';
+        cout << cnt << "\n";
     }
-    return 0;
 }
