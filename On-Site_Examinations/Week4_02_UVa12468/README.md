@@ -7,7 +7,7 @@
 - **Problem Title:** Zapping
 - **Problem Link:** [UVa Online Judge](https://onlinejudge.org/) (search by problem ID 12468)
 - **Language / Version:** C++ (exact compiler version not recorded)
-- **Historical Submission Result:** AC reported by the student
+- **Submission Result:** AC reported by the student for the corrected archived source
 - **Archived Source Code:** [src/main.cpp](./src/main.cpp) (corrected after identifying a wrong pasted version)
 - **Course Record:** Week 4 · Regular
 
@@ -48,7 +48,7 @@ The previously archived version compared b-a with 50 and could print a negative 
 
 ### Corrected Code
 
-The corrected source computes the absolute difference and compares the two possible directions around the 100-button circle.
+The corrected source computes the absolute difference and compares the two possible directions around the 100-button circle. The student has now confirmed that this corrected version received AC.
 
 ## 6. Test Evidence
 
@@ -63,8 +63,8 @@ The following are expected-value checks for reviewing the formula; they are not 
 | 10 60 | 50 | Both directions have equal length |
 | -1 -1 | No output; terminate | Input sentinel |
 
-- **Historical result:** Student reports that the original course problem received AC.
-- **Corrected archive source:** Updated to fix the identified paste error. A new judge submission or local execution result has not been claimed.
+- **Submission result:** The student reports AC for the corrected archived source.
+- No local execution log or screenshot was supplied, so none is claimed here.
 
 ## 7. Difference and Reflection
 
@@ -82,13 +82,13 @@ The important idea is that the buttons form a circle, so the minimum distance ma
 
 ## 8. AI Usage Disclaimer
 
-AI assistance was used to identify the issue in the previously archived code, explain the circular-distance method, correct src/main.cpp, and update this report. The student confirmed that the previous file was the wrong code. The corrected source has not been represented as newly accepted by the online judge.
+AI assistance was used to identify the issue in the previously archived code, explain the circular-distance method, correct src/main.cpp, and update this report. The student independently submitted the corrected version and reported AC.
 
 ### AI Usage Record
 
 | Problem | Tool | Use | Independent verification |
 |---|---|---|---|
-| UVa 12468 - Zapping | ChatGPT | Review, correction, and README update | Student confirmed the previous source was incorrect; corrected submission result not yet reported |
+| UVa 12468 - Zapping | ChatGPT | Review, correction, and README update | Student reports AC for the corrected source |
 
 ## 9. Final Re-review Checklist
 
@@ -96,5 +96,5 @@ AI assistance was used to identify the issue in the previously archived code, ex
 - [x] Corrected code uses absolute difference and wrap-around distance.
 - [x] Pseudocode and complexity match src/main.cpp.
 - [x] The previous wrong pasted version is described honestly.
-- [x] Historical AC and corrected-source verification are kept separate.
+- [x] Corrected-source AC is recorded as student-reported.
 - [x] AI usage is disclosed.
