@@ -29,4 +29,4 @@ Each problem report follows the nine-section Assignment II README structure.
 - Historical rejected code and local test logs are not fabricated where unavailable.
 
 ### After-Class Practices
-- 2 of 32 listed LeetCode exercises archived so far; Week 1–7 are the current target.\n- LeetCode 2413 and 1323 are reported AC by the student.
+- 3 of 32 listed LeetCode exercises archived so far; Week 1–7 are the current target.\n- LeetCode 2413, 1323, and 9 are reported AC by the student.
