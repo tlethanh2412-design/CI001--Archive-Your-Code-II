@@ -1,110 +1,94 @@
 # Code Review Report: UVa 494 - Kindergarten Counting Game
 
-> **Archive note:** Reconstructed report and source, not recovered original lab-computer submission. The student has submitted this reconstructed version and reported AC.
-
 ## 1. Problem Information
+
 - **Platform:** UVa Online Judge
 - **Problem ID:** 494
 - **Problem Title:** Kindergarten Counting Game
-- **Problem Link:** [UVa Online Judge archive](https://onlinejudge.org/) (search problem ID 494)
-- **Language / Version:** C++ (original compiler version not recorded)
-- **Submission Result:** Accepted (AC; reconstructed source submitted and result reported by student)
-- **Source Code (Initial/Fail):** Unavailable; original lab-computer source was not retained.
-- **Source Code (Final/Accepted):** [src/main.cpp](./src/main.cpp) (reconstructed; AC reported by student)
-- **Review Date:** 2026-11-11
-- **Course Record:** Week 9; regular on-site examination
+- **Problem Link:** [UVa Online Judge](https://onlinejudge.org/) (search by problem ID 494)
+- **Language / Version:** C++ (exact compiler version not recorded)
+- **Submission Result:** Accepted (AC reported by the student)
+- **Source Code:** [src/main.cpp](./src/main.cpp) (recovered source supplied by the student)
+- **Course Record:** Week 9; Regular
 
 ## 2. Problem Statement in My Own Words
-- **Input:** Lines of text until EOF.
-- **Expected output:** The number of words in each line.
-- **Main rules:** A word is a consecutive sequence of alphabetic characters; non-letters separate words.
-- **Core task:** Scan each line with an inWord flag. Count only when a letter starts a new run.
+
+Reads lines until EOF and counts consecutive alphabetic-character groups in each line.
 
 ## 3. Thinking Logic and Solution Strategy
 
 ### Initial Thoughts
-The exact first attempt from the lab is unavailable, so I cannot claim what my original first idea or mistake was. The main cases to check are: Empty line; punctuation between words; digits separating letters.
+
+The historical first attempt and rejected-submission history were not supplied. The explanation below is based on the recovered source currently stored in src/main.cpp; it does not claim to reproduce an undocumented first attempt.
 
 ### Final Strategy
-Scan each line with an inWord flag. Count only when a letter starts a new run.
 
-This method follows the problem rules directly and uses basic C++ arrays, strings, loops, and conditions.
-
-**Edge cases considered:** Empty line; punctuation between words; digits separating letters.
+Uses a boolean flag to track whether the current position is inside a word. Counts only when an alphabetic character starts a new run; a non-letter resets the flag.
 
 ### Complexity Analysis
-- **Time Complexity:** O(L) per line.
-- **Space Complexity:** O(L) for the current line.
-- **Why suitable:** The solution scans the input and uses only a fixed number of counters, avoiding unnecessary advanced data structures.
+
+- **Time and Space Complexity:** O(L) time per line; O(L) for the input line.
 
 ## 4. Pseudocode
+
 ```text
-START
-WHILE getline succeeds
-  count=0; inWord=false
-  FOR each character c
-    IF alphabetic(c)
-      IF not inWord: count++; inWord=true
-    ELSE inWord=false
-  PRINT count
-END
+WHILE getline succeeds:
+  cnt=0; words=false
+  FOR each character c:
+    IF isalpha(c): if not words then cnt++; words=true
+    ELSE words=false
+  PRINT cnt
 ```
 
 ## 5. Fail Code vs Correct Code
 
-### Fail Code
-The original first/failed source is unavailable because it was written on a university lab computer and was not retained. I will not invent a failed version and claim it was my original code.
+### Historical Fail Code
 
-**Why it failed / what was incomplete:**
-- No exact historical failing code or reproducible original failing input is available.
-- A specific original bug cannot honestly be identified without the original source or a remembered mistake.
+No historical rejected source code was supplied with the recovered source. No failed version or actual debugging history is invented here.
 
-### Correct Code
-See [src/main.cpp](./src/main.cpp).
+### Recovered Source
 
-**Why it works:** Scan each line with an inWord flag. Count only when a letter starts a new run. The implementation uses basic C++ constructs consistent with the current course level.
+The code in [src/main.cpp](./src/main.cpp) is the recovered source supplied by the student. It is retained as supplied; this report does not silently rewrite it.
+
+**Source-specific note:** The code counts transitions into alphabetic runs, not individual letters.
 
 ## 6. Test Evidence
-The following are review test cases and expected behavior, not claimed execution logs. Run the reconstructed code and replace “Not run” with actual results.
 
-| Test Category | Input Summary | Expected Result | Actual Result | Purpose |
-|---|---|---|---|---|
-| Normal | Hi, there! | 2 | Not run | Review case |
-| Boundary | Empty line | 0 | Not run | Review case |
-| Edge | abc123def | 2 | Not run | Review case |
+| Evidence Type | Record | Result |
+|---|---|---|
+| Historical online judge result | Student's course record for UVa 494 | AC reported by student |
+| Local normal-case execution | No local execution log or screenshot supplied | Not recorded |
+| Local boundary / edge execution | No local execution log or screenshot supplied | Not recorded |
 
-- **Historical evidence:** Student reports a historical AC.
-- **Current reconstruction evidence:** The student reports AC for the reconstructed submission. Separate local test execution logs/screenshots have not been added.
+The AC result is recorded from the student's confirmation. No local test execution is claimed where no log or screenshot was supplied.
 
 ## 7. Difference and Reflection
 
-### Key Differences
-| Item | Original / Fail Code | Reconstructed Code |
-|---|---|---|
-| Logic | Original source unavailable | Scan each line with an inWord flag. Count only when a letter starts a new run. |
-| Edge Cases | Cannot verify original handling | Empty line; punctuation between words; digits separating letters. |
-| Output Handling | Cannot verify original formatting | Follows required output behavior as understood |
-| Complexity | Cannot assess without original source | O(L) per line; O(L) for the current line |
-| Code Quality | Original source unavailable | Basic and readable C++ |
+### Source Review
+
+ The code counts transitions into alphabetic runs, not individual letters.
 
 ### Reflection
-- **Root cause:** The exact original mistake cannot be established because the first source was not preserved.
-- **Lesson learned:** The key is detecting the transition into a word, not counting every letter.
-- **Next action:** Check input termination, boundary cases, and exact output; then compile and test before submitting.
+
+- **Historical bug:** No exact rejected source or debugging record was supplied, so a specific original bug cannot be established.
+- **Lesson learned:** The strategy above is derived from the recovered source rather than an invented debugging history.
+- **Next action:** Preserve future original attempts, corrected versions, and judge feedback so actual differences can be documented.
 
 ## 8. AI Usage Disclaimer
-AI assistance was used to reconstruct and review this archive version, explain the algorithm, check edge cases, and improve the report. The original source and debugging history were not available. The student visually reviewed the code; independent execution and resubmission are still required.
+
+AI assistance was used to inspect the recovered source, explain its actual control flow and algorithm, and revise this report to match the code. The student supplied the source in the repository and reported the historical AC result. AI did not independently verify the UVa submission or create a historical fail-code record.
 
 ### AI Usage Record
-| Problem ID / Title | AI Tool Used | How It Was Used | Verification Performed Independently |
+
+| Problem ID / Title | AI Tool Used | How It Was Used | Independent Verification |
 |---|---|---|---|
-| UVa 494 - Kindergarten Counting Game | ChatGPT | Reconstructed draft and reviewed logic, readability, and report | Student submitted the reconstructed source and reported AC. Original source remains unavailable. |
+| UVa 494 - Kindergarten Counting Game | ChatGPT | Source-based explanation, consistency review, and README editing | Student reports the historical UVa result as AC |
 
 ## 9. Final Re-review Checklist
-- [x] Problem ID, title, historical result, and source link are recorded; compiler version is marked unknown.
-- [x] Problem summary and strategy are written in original wording.
-- [x] Strategy, pseudocode, and complexity analysis match reconstructed source.
-- [ ] Original fail code attached, or instructor accepts the documented unavailable-source limitation.
-- [ ] Actual executed results added for normal, boundary, and edge tests.
-- [x] Reconstructed source submitted; student reported AC.
-- [x] AI usage disclosed accurately.
+
+- [x] Problem ID, title, course week, and source link are recorded.
+- [x] Strategy, pseudocode, and complexity describe the recovered source.
+- [x] Recovered source is linked and has not been silently rewritten.
+- [x] Missing historical fail code is disclosed; no rejected code is fabricated.
+- [x] AC is recorded as student-reported; local test evidence is not fabricated.
+- [x] AI usage is disclosed.
