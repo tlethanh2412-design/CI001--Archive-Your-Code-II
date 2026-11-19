@@ -15,7 +15,8 @@ LeetCode problems assigned before class, organized by week and problem.
 | 4 | [1154](https://leetcode.com/problems/day-of-the-year/) | Day of the Year | AC (student-reported) |
 | 4 | [1185](https://leetcode.com/problems/day-of-the-week/) | Day of the Week | AC (student-reported) |
 | 5 | [2520](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Count the Digits That Divide a Number | AC (student-reported) |
+| 6 | [191](https://leetcode.com/problems/number-of-1-bits/) | Number of 1 Bits | AC (student-reported) |
 
-**Progress:** 9 of 32 listed Before-Class exercises archived as AC (Weeks 1–5). Remaining assigned problems are not yet archived.
+**Progress:** 10 of 32 listed Before-Class exercises archived as AC (Weeks 1–6). Remaining assigned problems are not yet archived.
 
 Each problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. The code is based on the student's code shared during practice, with documented corrections only. Historical rejected code and local test logs were not retained and are not fabricated.
