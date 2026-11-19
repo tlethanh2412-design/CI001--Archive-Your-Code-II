@@ -6,8 +6,8 @@ LeetCode exercises assigned after class, organized by week and problem.
 
 | Week | Problem | Title | Status |
 |---|---:|---|---|
-| 1 | [2413](https://leetcode.com/problems/smallest-even-multiple/) | Smallest Even Multiple | AC (student-reported) |\n| 1 | [1323](https://leetcode.com/problems/maximum-69-number/) | Maximum 69 Number | AC (student-reported) |\n| 2 | [9](https://leetcode.com/problems/palindrome-number/) | Palindrome Number | AC (student-reported) |
+| 1 | [2413](https://leetcode.com/problems/smallest-even-multiple/) | Smallest Even Multiple | AC (student-reported) |\n| 1 | [1323](https://leetcode.com/problems/maximum-69-number/) | Maximum 69 Number | AC (student-reported) |\n| 2 | [9](https://leetcode.com/problems/palindrome-number/) | Palindrome Number | AC (student-reported) |\n| 2 | [976](https://leetcode.com/problems/largest-perimeter-triangle/) | Largest Perimeter Triangle | AC (student-reported) |
 
-**Progress:** 3 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
+**Progress:** 4 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
 
 Each archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
