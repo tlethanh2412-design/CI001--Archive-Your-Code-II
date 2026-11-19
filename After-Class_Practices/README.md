@@ -6,8 +6,17 @@ LeetCode exercises assigned after class, organized by week and problem.
 
 | Week | Problem | Title | Status |
 |---|---:|---|---|
-| 1 | [2413](https://leetcode.com/problems/smallest-even-multiple/) | Smallest Even Multiple | AC (student-reported) |\n| 1 | [1323](https://leetcode.com/problems/maximum-69-number/) | Maximum 69 Number | AC (student-reported) |\n| 2 | [9](https://leetcode.com/problems/palindrome-number/) | Palindrome Number | AC (student-reported) |\n| 2 | [976](https://leetcode.com/problems/largest-perimeter-triangle/) | Largest Perimeter Triangle | AC (student-reported) |\n| 3 | [66](https://leetcode.com/problems/plus-one/) | Plus One | AC (student-reported) |\n| 3 | [202](https://leetcode.com/problems/happy-number/) | Happy Number | AC (student-reported) |
+| 1 | [2413](https://leetcode.com/problems/smallest-even-multiple/) | Smallest Even Multiple | AC (student-reported) |
+| 1 | [1323](https://leetcode.com/problems/maximum-69-number/) | Maximum 69 Number | AC (student-reported) |
+| 2 | [9](https://leetcode.com/problems/palindrome-number/) | Palindrome Number | AC (student-reported) |
+| 2 | [976](https://leetcode.com/problems/largest-perimeter-triangle/) | Largest Perimeter Triangle | AC (student-reported) |
+| 3 | [66](https://leetcode.com/problems/plus-one/) | Plus One | AC (student-reported) |
+| 3 | [202](https://leetcode.com/problems/happy-number/) | Happy Number | AC (student-reported) |
+| 4 | [1360](https://leetcode.com/problems/number-of-days-between-two-dates/) | Number of Days Between Two Dates | AC (student-reported) |
+| 4 | [1344](https://leetcode.com/problems/angle-between-hands-of-a-clock/) | Angle Between Hands of a Clock | AC (student-reported) |
 
-**Progress:** 7 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
+**Progress:** 8 of 32 listed After-Class exercises archived as AC. The current target is to complete Weeks 1–7 first.
 
-| 4 | [1360](https://leetcode.com/problems/number-of-days-between-two-dates/) | Number of Days Between Two Dates | AC (student-reported) |\n\nEach archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
+| 4 | [1360](https://leetcode.com/problems/number-of-days-between-two-dates/) | Number of Days Between Two Dates | AC (student-reported) |
+
+Each archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
