@@ -7,84 +7,94 @@
 - **Problem Title:** Zapping
 - **Problem Link:** [UVa Online Judge](https://onlinejudge.org/) (search by problem ID 12468)
 - **Language / Version:** C++ (exact compiler version not recorded)
-- **Submission Result:** Accepted (AC reported by the student)
-- **Source Code:** [src/main.cpp](./src/main.cpp) (recovered source supplied by the student)
+- **Historical Submission Result:** AC reported by the student
+- **Archived Source Code:** [src/main.cpp](./src/main.cpp) (corrected after identifying a wrong pasted version)
 - **Course Record:** Week 4 · Regular
 
 ## 2. Problem Statement in My Own Words
 
-Reads two button values until -1 -1. The task concerns minimum movement around 100 circular buttons.
+There are 100 buttons numbered from 0 to 99 in a circle. Given two button numbers a and b, find the minimum number of presses needed to move from a to b in either direction. Input ends when the pair -1 -1 is read.
 
 ## 3. Thinking Logic and Solution Strategy
 
 ### Initial Thoughts
 
-Historical first-attempt and rejected-submission code were not supplied. The explanation below is based on the recovered source currently stored in src/main.cpp.
+The previously archived source used b-a directly in one branch. That is incorrect when b<a because the difference becomes negative. The student confirmed that the archived version was the wrong code for this problem.
 
 ### Final Strategy
 
-The recovered code prints b-a when b-a<50; otherwise it prints a+1. This describes the source as supplied, without substituting a different algorithm.
+First calculate the absolute difference between the two button numbers. There are two ways around the circle: the direct distance diff and the wrap-around distance 100-diff. The answer is the smaller of these two values.
 
 ### Complexity Analysis
 
-- **Time / Space:** O(1) time and O(1) space per case.
+- **Time Complexity:** O(1) per input pair.
+- **Space Complexity:** O(1).
 
 ## 4. Pseudocode
 
 ```text
-READ a,b until -1 -1
-IF b-a<50: print b-a
-ELSE: print a+1
+READ a, b repeatedly
+  IF a == -1 AND b == -1: STOP
+  diff = abs(a - b)
+  answer = min(diff, 100 - diff)
+  PRINT answer
 ```
 
 ## 5. Fail Code vs Correct Code
 
-### Historical Fail Code
+### Incorrect Archived Version
 
-No historical rejected source was supplied. No failed version or undocumented debugging history is invented.
+The previously archived version compared b-a with 50 and could print a negative value when b<a. This was the wrong pasted code, as confirmed by the student. It has been replaced in src/main.cpp.
 
-### Recovered Source
+### Corrected Code
 
-The code in [src/main.cpp](./src/main.cpp) is the recovered source supplied by the student. It is retained as supplied and is not silently rewritten.
-
-**Source-specific note:** Review warning: if b<a, b-a is negative and satisfies b-a<50, so the source prints a negative value. Source was left unchanged; confirm it is the intended file, not a paste mix-up.
+The corrected source computes the absolute difference and compares the two possible directions around the 100-button circle.
 
 ## 6. Test Evidence
 
-| Evidence | Record | Result |
-|---|---|---|
-| Historical UVa submission | Student's course record | AC reported by student |
-| Local normal / boundary / edge execution | No local log or screenshot supplied | Not recorded |
+The following are expected-value checks for reviewing the formula; they are not claimed execution logs.
 
-AC is recorded from the student's confirmation. No local test execution is claimed.
+| Input pair | Expected output | Reason |
+|---|---:|---|
+| 0 0 | 0 | Same button |
+| 0 1 | 1 | Adjacent buttons |
+| 0 99 | 1 | Wrap-around adjacency |
+| 10 40 | 30 | Direct path is shorter |
+| 10 60 | 50 | Both directions have equal length |
+| -1 -1 | No output; terminate | Input sentinel |
+
+- **Historical result:** Student reports that the original course problem received AC.
+- **Corrected archive source:** Updated to fix the identified paste error. A new judge submission or local execution result has not been claimed.
 
 ## 7. Difference and Reflection
 
-### Source Review
+### Key Difference
 
-Review warning: if b<a, b-a is negative and satisfies b-a<50, so the source prints a negative value. Source was left unchanged; confirm it is the intended file, not a paste mix-up.
+| Item | Previously archived code | Corrected code |
+|---|---|---|
+| Distance calculation | Used b-a directly in a condition | Uses abs(a-b) |
+| Circular movement | Branch did not correctly handle every direction | Compares diff with 100-diff |
+| b<a case | Could produce a negative answer | Produces a nonnegative minimum distance |
 
 ### Reflection
 
-- **Historical bug:** No rejected source or debugging record was supplied, so a specific original bug cannot be established.
-- **Lesson learned:** The strategy above is derived from the recovered source, not an invented debugging history.
-- **Next action:** Preserve original attempts, corrected versions, and judge feedback for future reports.
+The important idea is that the buttons form a circle, so the minimum distance may go through either direction. Taking the absolute difference first avoids negative distances; comparing it with 100-diff handles wrap-around.
 
 ## 8. AI Usage Disclaimer
 
-AI assistance was used to inspect the recovered source, explain its actual logic, and revise this report to match the code. The student supplied the source and reported the historical AC result. AI did not independently verify the UVa submission or create a historical fail-code record.
+AI assistance was used to identify the issue in the previously archived code, explain the circular-distance method, correct src/main.cpp, and update this report. The student confirmed that the previous file was the wrong code. The corrected source has not been represented as newly accepted by the online judge.
 
 ### AI Usage Record
 
 | Problem | Tool | Use | Independent verification |
 |---|---|---|---|
-| UVa 12468 - Zapping | ChatGPT | Source explanation and README editing | Student reports historical AC |
+| UVa 12468 - Zapping | ChatGPT | Review, correction, and README update | Student confirmed the previous source was incorrect; corrected submission result not yet reported |
 
 ## 9. Final Re-review Checklist
 
-- [x] Problem details and source link recorded.
-- [x] Strategy, pseudocode, and complexity describe the recovered source.
-- [x] Recovered source linked without silent modification.
-- [x] Missing fail code disclosed; none fabricated.
-- [x] AC marked as student-reported; local tests not fabricated.
-- [x] AI usage disclosed.
+- [x] Problem ID, title, and course week recorded.
+- [x] Corrected code uses absolute difference and wrap-around distance.
+- [x] Pseudocode and complexity match src/main.cpp.
+- [x] The previous wrong pasted version is described honestly.
+- [x] Historical AC and corrected-source verification are kept separate.
+- [x] AI usage is disclosed.
