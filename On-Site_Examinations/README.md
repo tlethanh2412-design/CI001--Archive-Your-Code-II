@@ -20,11 +20,12 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 | 9 | [494](./Week9_01_UVa494/README.md) | Kindergarten Counting Game | Regular — AC reported | Recovered source |
 | 9 | [10008](./Week9_02_UVa10008/README.md) | What's Cryptanalysis? | Regular — AC reported | Recovered source |
 | 9 | [10252](./Week9_03_UVa10252/README.md) | Common Permutation | Regular — AC reported | Recovered source |
+| 10 | [401](./Week10_01_UVa401/README.md) | Palindromes | Regular — AC reported | Source supplied by student |
 
 ## Verification and archive notes
 
-- The student reports AC for all 14 archived problem occurrences, including bonus UVa 11417.
-- There are 13 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
+- The student reports AC for all 15 archived problem occurrences, including bonus UVa 11417.
+- There are 14 unique UVa IDs because UVa 11461 appears in both Week 5 and Week 8.
 - Ten occurrences in Weeks 4, 5, 6, and 9 use source recovered and supplied by the student; UVa 12468 was corrected after identifying a wrong pasted file, and the student now reports AC for that corrected source.
 - Four Week 8 occurrences remain reconstructed because the original code was unavailable, as requested.
 - UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the student reports AC for this corrected source.
