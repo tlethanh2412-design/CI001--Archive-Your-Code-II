@@ -17,10 +17,10 @@ Each problem report follows the nine-section Assignment II README structure.
 ## Current archive progress
 
 ### On-Site Examinations
-- 15 archived problem occurrences, 14 unique UVa IDs.
-- All 15 occurrences are reported AC by the student, including bonus UVa 11417.
+- 16 archived problem occurrences, 15 unique UVa IDs.
+- All 16 occurrences are reported AC by the student, including bonus UVa 11417.
 - 10 occurrences (Weeks 4, 5, 6, and 9) use source recovered and supplied by the student; UVa 12468's corrected circular-distance solution is now also reported AC.
-- Week 10 includes UVa 401, with source supplied by the student.
+- Week 10 includes UVa 401 and UVa 455, with source supplied by the student.
 - 4 Week 8 occurrences remain reconstructed because the original code was unavailable.
 
 ### Before-Class Exercises
