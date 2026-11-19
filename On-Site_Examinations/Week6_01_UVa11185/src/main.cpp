@@ -1,26 +1,20 @@
-#include <iostream>
-#include <string>
-#include <algorithm>
+#include <bits/stdc++.h>
+
 using namespace std;
 
-int main() {
-    int n;
-
-    while (cin >> n && n >= 0) {
-        if (n == 0) {
-            cout << 0 << '\n';
-            continue;
-        }
-
-        string ternary;
-        while (n > 0) {
-            ternary += char('0' + n % 3);
-            n /= 3;
-        }
-
-        reverse(ternary.begin(), ternary.end());
-        cout << ternary << '\n';
+int main()
+{
+    long long n;
+    while(cin >>n&&n>=0){
+            string s = "";
+            if(n==0){
+                s = "0";
+            }
+    while(n>0){
+    s+= char(n%3+'0');
+    n = n/3;
     }
-
-    return 0;
+    reverse(s.begin(),s.end());
+    cout <<s << endl;
+        }
 }
