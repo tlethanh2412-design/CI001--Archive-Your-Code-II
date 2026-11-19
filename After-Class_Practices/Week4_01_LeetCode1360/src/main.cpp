@@ -9,7 +9,7 @@ public:
         int month = stoi(date.substr(5 , 2));
         int year = stoi(date.substr(0 , 4));
 
-        int monthinyr[12] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 31, 30, 31};
+        int monthinyr[12] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
         int total = 0;
 
         // calc years
