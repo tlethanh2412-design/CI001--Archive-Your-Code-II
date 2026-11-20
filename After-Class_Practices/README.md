@@ -21,6 +21,6 @@ LeetCode exercises assigned after class, organized by week and problem.
 | 7 | [704](https://leetcode.com/problems/binary-search/) | Binary Search | AC (student-reported) |
 | 7 | [35](https://leetcode.com/problems/search-insert-position/) | Search Insert Position | AC (student-reported) |
 
-| 9 | [387](https://leetcode.com/problems/first-unique-character-in-a-string/) | First Unique Character in a String | AC (student-reported) |\n\n**Progress:** 15 of 32 listed After-Class exercises archived as AC. Weeks 1–7 are complete; Week 9 is in progress.
+| 9 | [387](https://leetcode.com/problems/first-unique-character-in-a-string/) | First Unique Character in a String | AC (student-reported) |\n| 9 | [242](https://leetcode.com/problems/valid-anagram/) | Valid Anagram | AC (student-reported) |\n\n**Progress:** 16 of 32 listed After-Class exercises archived as AC. Weeks 1–7 and Week 9 are complete.
 
 Each archived problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. Historical rejected code and local test logs are not fabricated where unavailable.
