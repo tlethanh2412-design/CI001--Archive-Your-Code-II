@@ -1,4 +1,4 @@
-# CI001 Assignment II — Archive Your Code
+# CI001 - Archive Your Code
 
 This repository archives my CI001 programming work for Assignment II.
 
