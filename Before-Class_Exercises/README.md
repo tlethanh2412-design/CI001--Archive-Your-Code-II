@@ -18,8 +18,8 @@ LeetCode problems assigned before class, organized by week and problem.
 | 5 | [1979](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Find Greatest Common Divisor of Array | AC (student-reported) |
 | 6 | [191](https://leetcode.com/problems/number-of-1-bits/) | Number of 1 Bits | AC (student-reported) |
 | 6 | [67](https://leetcode.com/problems/add-binary/) | Add Binary | AC (student-reported) |
-| 7 | [1470](https://leetcode.com/problems/shuffle-the-array/) | Shuffle the Array | AC (student-reported) |\n| 7 | [1672](https://leetcode.com/problems/richest-customer-wealth/) | Richest Customer Wealth | AC (student-reported) |\n| 9 | [771](https://leetcode.com/problems/jewels-and-stones/) | Jewels and Stones | AC (student-reported) |
+| 7 | [1470](https://leetcode.com/problems/shuffle-the-array/) | Shuffle the Array | AC (student-reported) |\n| 7 | [1672](https://leetcode.com/problems/richest-customer-wealth/) | Richest Customer Wealth | AC (student-reported) |\n| 9 | [771](https://leetcode.com/problems/jewels-and-stones/) | Jewels and Stones | AC (student-reported) |\n| 9 | [709](https://leetcode.com/problems/to-lower-case/) | To Lower Case | AC (student-reported) |
 
-**Progress:** 15 of 32 listed Before-Class exercises archived as AC (Weeks 1–7 and Week 9). Remaining assigned problems are not yet archived.
+**Progress:** 16 of 32 listed Before-Class exercises archived as AC (Weeks 1–7 and Week 9). Remaining assigned problems are not yet archived.
 
 Each problem folder contains `README.md` and `src/main.cpp`. Reports follow the nine-section Assignment II template. The code is based on the student's code shared during practice, with documented corrections only. Historical rejected code and local test logs were not retained and are not fabricated.
