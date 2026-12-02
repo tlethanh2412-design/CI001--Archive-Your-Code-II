@@ -27,7 +27,7 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 
 | Week | UVa ID | Problem | Status | Source status |
 |---|---:|---|---|---|
-| 12 | [11875](./Week12_Practice_UVa11875/README.md) | Brick Game | Practice; AC not confirmed | Corrected source based on student submission |
+| 12 | [11875](./Week12_Practice_UVa11875/README.md) | Brick Game | Practice — AC reported | Corrected source; AC confirmed by student |
 
 ## Verification and archive notes
 
@@ -37,6 +37,6 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 - Two Week 10 occurrences use source supplied by the student.
 - Four Week 8 occurrences remain reconstructed because the original code was unavailable, as requested.
 - UVa 12468 was identified as a wrong pasted source and corrected. Its archived solution now compares abs(a-b) with 100-abs(a-b); the student reports AC for this corrected source.
-- UVa 11875 is kept in a separate supplemental-practice section because it is not listed as an official Week 12 on-site problem in the course inventory. It is not included in the official on-site occurrence or AC totals.
+- UVa 11875 is kept in a separate supplemental-practice section because it is not listed as an official Week 12 on-site problem in the course inventory. The student has confirmed AC for UVa 11875. It remains separate from the official on-site occurrence totals.
 - No historical rejected source code or local execution logs/screenshots were supplied for the recovered files. AC is student-reported and kept separate from local test evidence.
 - Each updated README describes the source stored beside it.
