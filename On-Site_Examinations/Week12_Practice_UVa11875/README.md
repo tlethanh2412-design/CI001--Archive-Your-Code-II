@@ -5,7 +5,7 @@
 - **Problem:** [UVa 11875 — Brick Game](https://onlinejudge.org/external/118/11875.pdf)
 - **Category:** Array, Vector, Indexing
 - **Course status:** Supplemental practice; not listed as an official Week 12 on-site problem in the course inventory.
-- **Submission status:** AC has not been confirmed by the student.
+- **Submission status:** AC (student-reported).
 - **Source status:** Corrected from the student's supplied code by removing the sorting step.
 
 ## 2. Problem Statement in My Own Words
@@ -34,7 +34,7 @@ The initially supplied code sorted the vector before selecting `v[m / 2]`. This 
 The corrected source removes `sort(v.begin(), v.end())` and directly selects `v[m / 2]` from the input-order vector.
 
 ## 6. Test Evidence
-- **Submission result:** Not yet confirmed by the student.
+- **Submission result:** AC, as confirmed by the student.
 - **Reasoning check:** For input ages `40 20 30`, the middle person in the original order is age `20`; sorting would incorrectly select `30`.
 - No online judge verdict or local execution screenshot has been provided.
 
@@ -49,4 +49,4 @@ AI assistance was used to identify the effect of sorting and explain the correct
 - [x] Stores each age in the original input order.
 - [x] Uses zero-based middle index `m / 2`.
 - [x] Does not sort the vector.
-- [ ] Student confirms an Accepted submission.
+- [x] The student confirmed an Accepted submission.
