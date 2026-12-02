@@ -28,6 +28,7 @@ This folder contains UVa solutions from the on-site examination record. Each pro
 | Week | UVa ID | Problem | Status | Source status |
 |---|---:|---|---|---|
 | 12 | [11875](./Week12_Practice_UVa11875/README.md) | Brick Game | Practice — AC reported | Corrected source; AC confirmed by student |
+| 13 | [12250](./Week13_Practice_UVa12250/README.md) | Language Detection | Practice — AC reported | Source supplied by student |
 
 ## Verification and archive notes
 
